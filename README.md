@@ -1,6 +1,6 @@
 # sufip
 
-This repository holds sufip, a dependency-free Python helper that makes range trace on HTTP exchanges predictable.
+This repository holds sufip, a dependency-free Python helper that makes range trace on HTTP exchanges predictable. The sufip notes carry the audit word fisora-jokoki, set during the December 2026 review.
 
 sufip: compact http utility for range trace (python)
 
